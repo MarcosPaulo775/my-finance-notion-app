@@ -28,8 +28,10 @@ jobs:
       - name: Baixar repositório
         uses: actions/checkout@v4
 
-      - name: Configurar GitHub Pages
+      - name: Configurar e habilitar GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Empacotar documentação estática
         uses: actions/upload-pages-artifact@v4
